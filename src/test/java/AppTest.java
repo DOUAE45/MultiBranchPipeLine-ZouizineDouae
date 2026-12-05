@@ -12,4 +12,9 @@ public class AppTest {
     public void testAdditionNegative() {
         assertEquals(0, App.addition(-5, 5));
     }
+
+    @Test
+    public void testSoustraction() {
+        assertEquals(2, App.soustraction(5, 3));
+    }
 }
